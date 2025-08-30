@@ -2,5 +2,5 @@
   "name": "torq/pimcore-azure-mysql",
   "type": "metapackage",
   "license": "MIT",
-  "description": "Configuration files for connecting to an Azure MySQL instance with Pimcore",
+  "description": "Configuration files for connecting to an Azure MySQL instance with Pimcore"
 }
